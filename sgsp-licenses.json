@@ -1,0 +1,10 @@
+{
+  "licenses": {
+    "SGSP-CLIENT-001": {
+      "status": "active",
+      "allowedMachineIds": [],
+      "expires": "2026-12-31",
+      "clientName": "Client 001"
+    }
+  }
+}
